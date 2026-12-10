@@ -25,8 +25,10 @@
         --text-1: 1.125rem;
         --text-2: 1.5rem;
         
-        --c-1: hsl(0 0% 8%);
-        --c-2: hsl(0 0% 40%);
+        color-scheme: dark;
+        --c-bg: light-dark(hsl(0 0% 100%), hsl(0 0% 8%));
+        --c-1: light-dark(hsl(0 0% 8%), hsl(0 0% 92%));
+        --c-2: light-dark(hsl(0 0% 40%), hsl(0 0% 62%));
         
         --page-pad: var(--space-lg);
       }
@@ -34,6 +36,8 @@
       @media print {
         :root {
           font-size: 12px;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
         }
         body {
           --page-pad: var(--space-sm);
@@ -60,6 +64,7 @@
         font-size: var(--text-0);
         font-family: "Schibsted Grotesk", sans-serif;
         color: var(--c-1);
+        background: var(--c-bg);
         text-wrap: pretty;
         /* background: #141414;
         color: #eee; */
