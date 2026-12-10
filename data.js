@@ -1,7 +1,7 @@
 const experiences = [
     {
         company: `Flodesk`,
-        role: `Design systems director / design engineer`,
+        role: `Design systems director / Design engineer`,
         period: [2022, 2026],
         description: `Flodesk needed a design system with high attention to detail. I built the Grain design system to match their visual language. Scaled and maintained React components, the documentation, and a matching Figma UI library. Created multiple internal tools for designers and engineers. Continuously adopted it in the product until full migration.`,
     },
@@ -21,13 +21,13 @@ const experiences = [
     {
         company: `Perk`,
         companyAlt: `TravelPerk`,
-        role: `Design engineer`,
+        role: `Product designer / Design engineer`,
         period: [2016, 2017],
         description: `Joined early as the third product designer, designed and coded multiple areas of the platform. Advocated to the leadership for a design system, learned React, and worked with developers to convert our existing UI library to a full design system with a Sketch library and documentation.`
     },
     {
         company: `Quipu`,
-        role: `Product designer / art director`,
+        role: `Product designer / Art director / Design engineer`,
         period: [2014, 2016],
         description: `As the sole designer I oversaw the brand, marketing design, and the product. Redesigned the brand identity, designed and coded the public website. Mainly worked on the product, designing and implementing with CSS and HTML. Regularly drew illustrations for the blog.`
     },
