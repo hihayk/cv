@@ -23,7 +23,7 @@ const experiences = [
         companyAlt: `TravelPerk`,
         role: `Design engineer`,
         period: [2016, 2017],
-        description: `Joined early as the third product designer, designed and coded multiple areas of the platform. Advocated to the leadership for a design system and worked with developers to learn React and convert our existing UI library to a full design system with a Sketch library and documentation.`
+        description: `Joined early as the third product designer, designed and coded multiple areas of the platform. Advocated to the leadership for a design system, learned React, and worked with developers to convert our existing UI library to a full design system with a Sketch library and documentation.`
     },
     {
         company: `Quipu`,
@@ -53,7 +53,7 @@ const mentions = [
     },
     {
         source: `CSS-Tricks`,
-        topic: `Featuring Hayk An color tools`
+        topic: `Featuring Hayk An's color tools`
     },
     {
         source: `Frontend Focus`,
