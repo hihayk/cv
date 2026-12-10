@@ -289,13 +289,17 @@
       `
     });
     
-    languages.forEach(element => {
-      languagesSection.innerHTML += `
-        <div>
-          ${element}       
-        </div>
-      `
-    });
+    // languages.forEach((element, index) => {
+    //   languagesSection.innerHTML = `
+    //     <span>
+    //       ${element}
+    //     </span>
+    //   `
+    // });
+    
+    
+    languagesSection.innerHTML = `${languages.join(`, `)}.`
+    
 
     aboutSection.innerHTML = about
     
