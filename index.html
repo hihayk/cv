@@ -117,7 +117,12 @@
         display: grid;
         gap: var(--space-md);
         grid-template-columns: 14ch 4fr;
-        /* height: 7lh; */
+      }
+      @media (max-width: 720px) {
+        .experience-item {
+          grid-template-columns: 1fr;
+          gap: var(--space-xsm);
+        }
       }
       .experience-item p {
         text-wrap: pretty;
