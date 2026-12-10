@@ -20,6 +20,7 @@
         --space-sm: 1rem;
         --space-md: 1.5rem;
         --space-lg: 3rem;
+        --space-xlg: 5rem;
 
         --text-0: 0.875rem;
         --text-1: 1.125rem;
@@ -38,9 +39,10 @@
           font-size: 12px;
           print-color-adjust: exact;
           -webkit-print-color-adjust: exact;
+          color-scheme: dark;
         }
         body {
-          --page-pad: var(--space-sm);
+          --page-pad: var(--space-xlg);
         }
       }
 
@@ -56,6 +58,7 @@
    
       @page {
         size: A4;
+        margin: 0;
       }
       
       body {
