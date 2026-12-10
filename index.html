@@ -26,12 +26,17 @@
         --text-2: 1.5rem;
         
         --c-1: hsl(0 0% 8%);
-        --c-2: hsl(0 0% 40%);        
+        --c-2: hsl(0 0% 40%);
+        
+        --page-pad: var(--space-lg);
       }
 
       @media print {
         :root {
           font-size: 12px;
+        }
+        body {
+          --page-pad: var(--space-sm);
         }
       }
 
@@ -51,7 +56,7 @@
       
       body {
         margin: 0;
-        padding: var(--space-lg);
+        padding: var(--page-pad);
         font-size: var(--text-0);
         font-family: "Schibsted Grotesk", sans-serif;
         color: var(--c-1);
@@ -59,7 +64,7 @@
         /* background: #141414;
         color: #eee; */
       }
-      @media screen and (max-width: 720px) {
+      @media (max-width: 720px) {
         body {
           padding: var(--space-md);
         }
