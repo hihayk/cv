@@ -84,7 +84,7 @@ const languages = [
 
 const about = `<div>
 <p>
-Hola! <br/> I'm a product designer and design engineer. My background is in visual design and my preferred design tool is code. I build my designs with HTML/CSS and frameworks like React, with a focus on design systems. As a coding designer I work end to end, building the final working versions instead of mockups. I enjoy working with small teams and building solid, long-lasting architectures.
+Hola! <br/> I'm a product designer and design engineer. My background is in visual design and my preferred design tool is code. I build my designs with HTML/CSS and frameworks like React, with a focus on design systems. As a coding designer I work end to end, building the final working versions instead of mockups. I enjoy working with small teams and building solid long-lasting architectures.
 </p>
 </div>`
 
