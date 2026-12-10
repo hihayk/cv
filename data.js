@@ -32,7 +32,7 @@ const experiences = [
         description: `As the sole designer I oversaw the brand, marketing design, and the product. Redesigned the brand identity, designed and coded the public website. Mainly worked on the product, designing and implementing with CSS and HTML. Regularly drew illustrations for the blog.`
     },
     {
-        company: `Digital road`,
+        company: `Digital Road`,
         companyAlt: `Miscota`,
         role: `Web designer / art director`,
         period: [2011, 2014],
