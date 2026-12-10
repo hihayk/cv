@@ -16,7 +16,7 @@ const experiences = [
         company: `Typeform`,
         role: `Design engineer`,
         period: [2017, 2019],
-        description: `Built two design systems: Kitt for the main product and Sampler for public Typeforms. Both systems used Storybook and a Sketch UI library.`
+        description: `Built two design systems: Kitt for the main product and Sampler for public Typeforms. Both systems used Storybook and a matching Sketch UI library. Worked closely with engineers to adopt the new design systems.`
     },
     {
         company: `Perk`,
