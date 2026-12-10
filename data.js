@@ -16,7 +16,7 @@ const experiences = [
         company: `Typeform`,
         role: `Design engineer`,
         period: [2017, 2019],
-        description: `Built two design systems: Kitt for the main product and Sampler for public Typeforms. Both systems used Storybook and had matching Sketch UI libraries.. Worked closely with engineers to adopt the new design systems in the product and Typeforms.`
+        description: `Built two design systems: Kitt for the main product and Sampler for public Typeforms. Both systems used Storybook and had matching Sketch UI libraries. Worked closely with engineers to adopt the new design systems in the product and Typeforms.`
     },
     {
         company: `Perk`,
@@ -34,7 +34,7 @@ const experiences = [
     {
         company: `Digital Road`,
         companyAlt: `Miscota`,
-        role: `Web designer / art director`,
+        role: `Web designer / Art director`,
         period: [2011, 2014],
         description: `Led design working with multiple clients, designing websites and advertisements. Co-created multiple e-commerce websites. Created a templating system for maintaining a high volume of banners.`
     },
@@ -84,7 +84,7 @@ const languages = [
 
 const about = `<div>
 <p>
-Hola! <br/> I'm a product designer and design engineer. My background is in visual design and my preferred design tool is code. I build my designs with HTML/CSS and frameworks like React, with a focus on design systems. As a coding designer I work end to end, building the final working versions instead of mockups. I enjoy working with small teams and building solid long-lasting architectures.
+Hola! <br/> I'm a product designer and design engineer. My background is in visual design and my preferred design tool is code. I build my designs with HTML/CSS and frameworks like React, with a focus on design systems. As a coding designer I work end to end, building the final working versions instead of mockups. I enjoy working with small teams and building solid, long-lasting architectures.
 </p>
 </div>`
 
