@@ -3,27 +3,27 @@ const experiences = [
         company: `Flodesk`,
         role: `Design systems director / design engineer`,
         period: [2022, 2026],
-        description: `Flodesk needed a design system with high attention to detail. I built Grain design system to match their visual language. Scaled and maintained React components, the documentation, and a matching Figma UI library. Created multiple internal tools for designers and engineers. Continiousy adopted it in the product until full migration.`,
+        description: `Flodesk needed a design system with high attention to detail. I built the Grain design system to match their visual language. Scaled and maintained React components, the documentation, and a matching Figma UI library. Created multiple internal tools for designers and engineers. Continuously adopted it in the product until full migration.`,
     },
     {
         company: `Loom`,
         companyAlt: `Atlassian`,
         role: `Design engineer`,
         period: [2019, 2022],
-        description: `Joined the team early, working with the founding designers and engineers built Lens design system. Scaled and maintained React components, the documentation, and a matching Figma UI library. With a dedicated small team, using Lens, rebuilt Loom video player. Now Lens are part of Atlassian.`,
+        description: `Joined the team early and, working with the founding designers and engineers, built the Lens design system. Scaled and maintained React components, the documentation, and a matching Figma UI library. With a dedicated small team, using Lens, rebuilt the Loom video player. Now Lens is part of Atlassian.`,
     },
     {
         company: `Typeform`,
         role: `Design engineer`,
         period: [2017, 2019],
-        description: `Built two design systems, Kitt for the main product, and Sampler for public Typeforms. Both systems used Storybook and a Sketch UI library.`
+        description: `Built two design systems: Kitt for the main product and Sampler for public Typeforms. Both systems used Storybook and a Sketch UI library.`
     },
     {
         company: `Perk`,
         companyAlt: `TravelPerk`,
         role: `Design engineer`,
         period: [2016, 2017],
-        description: `Joined early as third product designer, desiged and coded multiples areas of the platform. Advocated to the leadership for a design system and worked with developers to learn React and convert our existing UI library to a full design system with a Sketch library and documentation.`
+        description: `Joined early as the third product designer, designed and coded multiple areas of the platform. Advocated to the leadership for a design system and worked with developers to learn React and convert our existing UI library to a full design system with a Sketch library and documentation.`
     },
     {
         company: `Quipu`,
@@ -36,13 +36,13 @@ const experiences = [
         companyAlt: `Miscota`,
         role: `Web designer / art director`,
         period: [2011, 2014],
-        description: `Led design working with multiple clients, designing websites and advertisement. Co-created multiple e-commerce websites. Created a templating system for maintaining a high volume banners.`
+        description: `Led design working with multiple clients, designing websites and advertisements. Co-created multiple e-commerce websites. Created a templating system for maintaining a high volume of banners.`
     },
     {
         company: `Publiart`,
         role: `Graphic designer`,
         period: [2009, 2011],
-        description: `Designed and worked with multiple industrial printers on advertisment and stationary material. Designed and updated a newspapaer with Adobe InDesign.`
+        description: `Designed and worked with multiple industrial printers on advertising and stationery material. Designed and updated a newspaper with Adobe InDesign.`
     },
 ]
 
@@ -84,7 +84,7 @@ const languages = [
 
 const about = `<div>
 <p>
-Hola! <br/> I'm a product designer and design engineer. My background is in visual design and my preferred design tool is code, I build my designs with HTML/CSS and frameworks like React, with a focus on design systems. As a coding designer I work end to end, building the final working versions instead of mockups. I enjoy working with small teams and building solid long-lasting architectures.
+Hola! <br/> I'm a product designer and design engineer. My background is in visual design and my preferred design tool is code. I build my designs with HTML/CSS and frameworks like React, with a focus on design systems. As a coding designer I work end to end, building the final working versions instead of mockups. I enjoy working with small teams and building solid long-lasting architectures.
 </p>
 </div>`
 
